@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tanner Wakefield's student portfolio and résumé.">
+  <title>Tanner Wakefield | Student Portfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+  <style>
+    :root { --ink:#10233f; --muted:#5c6878; --accent:#b8e0a5; --paper:#f5f7f4; }
+    body { color:var(--ink); background:var(--paper); font-family:Inter, system-ui, -apple-system, "Segoe UI", sans-serif; }
+    .navbar { background:var(--ink); }
+    .navbar-brand, .nav-link { color:#fff !important; }
+    .hero { background:linear-gradient(135deg,#10233f 0%,#203d5e 68%,#426b68 100%); color:#fff; }
+    .hero .eyebrow { color:var(--accent); letter-spacing:.12em; text-transform:uppercase; font-size:.8rem; font-weight:700; }
+    .hero h1 { max-width:780px; font-size:clamp(2.5rem,6vw,4.8rem); letter-spacing:-.045em; }
+    .hero p { color:#e1e8ef; max-width:700px; font-size:1.15rem; }
+    .section-kicker { color:#426b68; letter-spacing:.12em; text-transform:uppercase; font-size:.75rem; font-weight:700; }
+    .resume-card, .highlight-card { background:#fff; border:1px solid #e2e8e2; border-radius:1rem; box-shadow:0 12px 32px #10233f0b; }
+    .resume-card h3 { font-size:1.08rem; font-weight:750; }
+    .resume-card .meta { color:var(--muted); font-size:.9rem; }
+    .resume-card ul { padding-left:1.2rem; }
+    .resume-card li { margin:.35rem 0; }
+    .highlight-card { height:100%; padding:1.5rem; }
+    .highlight-card h3 { font-size:1.15rem; }
+    .pill { display:inline-block; padding:.35rem .7rem; background:#e8f1e3; color:#284b3d; border-radius:999px; font-size:.85rem; margin:.2rem .25rem .2rem 0; }
+    footer { background:#10233f; color:#d7e0e8; }
+    a { color:#245b55; }
+    .btn-light { font-weight:700; }
+  </style>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container py-2">
+      <a class="navbar-brand fw-bold" href="index.html">Tanner Wakefield</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#siteNav" aria-controls="siteNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="siteNav">
+        <div class="navbar-nav ms-auto"><a class="nav-link" href="#resume">Résumé</a><a class="nav-link" href="scratch.html">Pickleball page</a><a class="nav-link" href="pickleball-mixer.html">Court mixer app</a></div>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero py-5">
+    <div class="container py-lg-5">
+      <p class="eyebrow">BYU student · Finance interests · Club leadership</p>
+      <h1>Learning how businesses work, then helping them work better.</h1>
+      <p class="mt-4">I’m studying pre-business at Brigham Young University and building experience through case competitions, startup work, and student leadership.</p>
+      <a class="btn btn-light rounded-pill px-4 py-2 mt-2" href="#resume">View my résumé</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="container py-5" id="resume">
+      <div class="row align-items-end mb-4">
+        <div class="col-lg-8"><p class="section-kicker mb-2">Résumé</p><h2 class="display-6 fw-bold mb-0">Education, experience, and leadership</h2></div>
+        <div class="col-lg-4 text-lg-end mt-3 mt-lg-0"><span class="pill">Provo, Utah</span><span class="pill">Expected graduation: 2029</span></div>
+      </div>
+
+      <div class="resume-card p-4 p-lg-5 mb-4">
+        <div class="d-flex flex-wrap justify-content-between gap-2"><div><h3 class="mb-1">Brigham Young University</h3><p class="meta mb-2">Pre-Business · Provo, Utah</p></div><span class="meta">Expected April 2029</span></div>
+        <ul class="mb-0"><li>Overall GPA: 3.7</li><li>Member of the Finance Society, Investment Banking Association, and Private Equity &amp; Venture Capital Association</li></ul>
+      </div>
+
+      <p class="section-kicker mb-3">Selected experience</p>
+      <div class="resume-card p-4 p-lg-5 mb-3">
+        <div class="d-flex flex-wrap justify-content-between gap-2"><div><h3 class="mb-1">Nursetech · On-Campus Intern</h3><p class="meta mb-2">Medical device startup · Provo, Utah</p></div><span class="meta">September 2025 – May 2026</span></div>
+        <ul class="mb-0"><li>Modeled cost of goods sold and unit economics for a new IV-line device to estimate launch pricing and margins.</li><li>Built a pipeline and CRM for more than 110 clinician interviews and tested hypotheses about unmet medical needs.</li></ul>
+      </div>
+      <div class="resume-card p-4 p-lg-5 mb-3">
+        <div class="d-flex flex-wrap justify-content-between gap-2"><div><h3 class="mb-1">BYU Paper LBO Modeling Case Competition · First Place</h3><p class="meta mb-2">Sponsored by BYU PE &amp; VC Association · Provo, Utah</p></div><span class="meta">March 2026</span></div>
+        <ul class="mb-0"><li>Modeled an acquisition of YETI at 13× EBITDA with a five-year hold, projecting 3.08× multiple on invested capital and 25.27% IRR.</li><li>Researched market strategy, product segments, and market share; identified international expansion and a shift toward direct-to-consumer sales as value levers.</li></ul>
+      </div>
+      <div class="resume-card p-4 p-lg-5 mb-3">
+        <div class="d-flex flex-wrap justify-content-between gap-2"><div><h3 class="mb-1">BYU Sunoco Case Competition · Top 15</h3><p class="meta mb-2">Sponsored by BYU Corporate Finance Association · Provo, Utah</p></div><span class="meta">March 2026</span></div>
+        <ul class="mb-0"><li>Recommended the Caribbean as an entry market and evaluated acquiring Statia Terminals to expand midstream operations.</li><li>Modeled a $495M–$770M acquisition at 11× EBITDA and projected a 2% increase in total revenue.</li></ul>
+      </div>
+      <div class="resume-card p-4 p-lg-5 mb-3">
+        <div class="d-flex flex-wrap justify-content-between gap-2"><div><h3 class="mb-1">BYU Private Credit Cheesecake Factory Case Competition · Participant</h3><p class="meta mb-2">Sponsored by BYU PE &amp; VC Association · Provo, Utah</p></div><span class="meta">March 2026</span></div>
+        <ul class="mb-0"><li>Proposed a $1.1B unitranche loan at 3.1× EBITDA, approximately 30% loan-to-value, priced at SOFR + 450 basis points.</li><li>Flagged the 2030 convertible maturity as a key risk and proposed a covenant requiring a refinancing plan.</li></ul>
+      </div>
+      <div class="resume-card p-4 p-lg-5 mb-4">
+        <div class="d-flex flex-wrap justify-content-between gap-2"><div><h3 class="mb-1">Thread Wallet Case Competition · Participant</h3><p class="meta mb-2">Sponsored by BYU FIN 180 · Provo, Utah</p></div><span class="meta">February 2026</span></div>
+        <ul class="mb-0"><li>Recommended factoring receivables to shorten a 45-day cash gap and free up working capital.</li><li>Suggested location-based advertising around participating Target stores and promotions for underperforming products.</li></ul>
+      </div>
+
+      <p class="section-kicker mb-3">Leadership and service</p>
+      <div class="row g-3">
+        <div class="col-lg-6"><div class="highlight-card"><h3>BYU Pickleball Club · Vice President</h3><p class="meta">September 2026 – Present</p><ul class="mb-0"><li>Coordinate weekly meetings and play for 50+ members, including court reservations and attendance.</li><li>Help oversee the club budget, dues, equipment, and tournament prizes.</li></ul></div></div>
+        <div class="col-lg-6"><div class="highlight-card"><h3>Volunteer Representative</h3><p class="meta">The Church of Jesus Christ of Latter-day Saints · București, Romania · July 2023 – July 2025</p><ul class="mb-0"><li>Taught weekly English classes to groups of 1–20 students.</li><li>Used Romanian to explain grammar and vocabulary, adapting explanations to the audience.</li></ul></div></div>
+      </div>
+
+      <div class="resume-card p-4 p-lg-5 mt-4">
+        <p class="section-kicker mb-2">Skills and interests</p>
+        <p class="mb-2"><strong>Language:</strong> Romanian, limited working proficiency</p>
+        <p class="mb-2"><strong>Recognition:</strong> Eagle Scout; salutatorian, Snow Canyon High School (2023)</p>
+        <p class="mb-0"><strong>Interests:</strong> Tennis, pickleball, strength training, and rock climbing</p>
+      </div>
+      <p class="small text-secondary mt-3">This public résumé leaves out personal contact details. Add them only if you want them visible online.</p>
+    </section>
+
+    <section class="container pb-5">
+      <div class="row g-3">
+        <div class="col-md-6"><div class="highlight-card"><p class="section-kicker">Outside class</p><h3>Pickleball and organizing play</h3><p class="mb-3">I help coordinate weekly club play and keep games moving. I made a simple court mixer as a small project based on that experience.</p><a href="scratch.html">Visit the pickleball page →</a></div></div>
+        <div class="col-md-6"><div class="highlight-card"><p class="section-kicker">Try it</p><h3>Pickleball court mixer</h3><p class="mb-3">Enter players, shuffle them into doubles courts, and see who is waiting for the next game.</p><a href="pickleball-mixer.html">Open the app →</a></div></div>
+      </div>
+    </section>
+  </main>
+  <footer class="py-4"><div class="container d-flex flex-wrap justify-content-between gap-2"><span>Tanner Wakefield · Student portfolio</span><a class="link-light" href="scratch.html">Scratch page</a></div></footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+</body>
+</html>

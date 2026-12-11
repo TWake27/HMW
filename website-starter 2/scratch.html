@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A beginner-friendly introduction to pickleball and club play.">
+  <title>Pickleball, Made Simple | Tanner Wakefield</title>
+  <link rel="stylesheet" href="css/scratch.css">
+  <script type="module" src="https://public.tableau.com/javascripts/api/tableau.embedding.3.latest.min.js"></script>
+</head>
+<body>
+  <header class="site-header"><nav aria-label="Main navigation"><a href="index.html">Professional page</a><a href="pickleball-mixer.html">Court mixer app</a><a href="#basics">Jump to the basics</a><a href="#positioning">CSS positioning</a></nav></header>
+  <main class="page-wrap" id="top">
+    <div class="hero-card">
+      <div>
+        <p class="eyebrow">A sport I enjoy</p>
+        <h1>Pickleball is better when everyone gets in the game.</h1>
+        <p>I’m the vice president of the BYU Pickleball Club. We coordinate weekly play for more than 50 members. This page shares a few basics about the sport and a small tool I made to help organize doubles games.</p>
+        <a class="jump-link" href="#basics">Start with the basics ↓</a>
+      </div>
+      <img src="assets/pickleball-court.svg" alt="Illustration of a pickleball paddle and ball on a court">
+    </div>
+
+    <div class="columns">
+      <div class="content-card" id="basics">
+        <p class="eyebrow">Quick intro</p>
+        <h2>How a game gets going</h2>
+        <p>Pickleball is played on a small court with paddles and a perforated plastic ball. Doubles is a common way to play, and the short court makes it easy to get a rally started.</p>
+        <ol>
+          <li>Get ready to play:
+            <ul>
+              <li>Bring a paddle and a pickleball.</li>
+              <li>Find three other players for a doubles game.</li>
+              <li>Agree on the score and serve order before starting.</li>
+            </ul>
+          </li>
+          <li>Play a rally, then rotate players so people get more games.</li>
+        </ol>
+        <p><a href="https://usapickleball.org/what-is-pickleball/overview-and-rules/" target="_blank" rel="noopener">Read the official USA Pickleball overview and rules</a>.</p>
+      </div>
+      <div class="content-card">
+        <p class="eyebrow">Watch</p>
+        <h2>Pickleball basics</h2>
+        <p>This short introduction from USA Pickleball covers the non-volley zone and two-bounce rule.</p>
+        <iframe class="video-frame" src="https://www.youtube-nocookie.com/embed/a_cvLGKxqOg" title="The Basics of Pickleball by USA Pickleball" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+    </div>
+
+    <section class="content-card positioning-section" id="positioning">
+      <p class="eyebrow">CSS chapter idea</p>
+      <h2>How positioning changes a page</h2>
+      <p>Most page elements follow the normal document flow. Block elements start on a new line, and inline elements sit within a line of text. CSS lets us change where items appear when a layout needs more than a simple stack.</p>
+      <p class="layout-note"><strong>Layout choice:</strong> The navigation and reading content stay in normal flow so the page remains easy to scan. The fixed “Back to top” link is the one persistent control; it stays available while scrolling, and extra space at the bottom keeps it from covering the final links.</p>
+
+      <div class="positioning-grid">
+        <div class="positioning-example">
+          <h3>Absolute position and z-index</h3>
+          <p>The container is the reference point for the label and court card. The label’s higher z-index puts it in front. Keeping both inside this fixed-size example avoids covering the page’s instructions.</p>
+          <div class="position-stage" role="img" aria-label="A label layered over a pickleball court card">
+            <div class="stage-card">Court 1</div>
+            <span class="stage-label">Now playing</span>
+          </div>
+        </div>
+
+        <div class="positioning-example">
+          <h3>Float lets text wrap</h3>
+          <p class="float-copy"><img class="float-court" src="assets/pickleball-court.svg" alt="Small pickleball court illustration">Float moves an image to one side so the surrounding text wraps around it. It is useful for this short explanation, but could make a long page harder to scan. Modern page layouts usually use Grid or Flexbox.</p>
+        </div>
+
+        <div class="positioning-example">
+          <h3>Inline and block display</h3>
+          <p>This <span class="inline-demo">inline label</span> stays in the sentence. The next label uses block behavior:</p>
+          <span class="block-demo">Block label starts on its own line</span>
+        </div>
+
+        <div class="positioning-example background-demo">
+          <h3>Background image and dimensions</h3>
+          <p>This panel has a set minimum height and a CSS background image. The text remains content in the panel, separate from the background.</p>
+        </div>
+      </div>
+
+      <p class="legacy-note"><strong>Older HTML:</strong> The <code>&lt;center&gt;</code> element is obsolete. Use CSS, such as Grid, Flexbox, or <code>text-align</code>, to align content in modern pages.</p>
+    </section>
+
+    <div class="content-card">
+      <p class="eyebrow">Club play</p>
+      <h2>A quick way to make courts</h2>
+      <p>When a group arrives at once, the hardest part can be deciding who plays together first. I made a simple mixer that shuffles a list into doubles courts and shows who is waiting. It is a starting point for organizing play, not a substitute for deciding rotations with the group.</p>
+      <a class="jump-link" href="pickleball-mixer.html">Open the court mixer app →</a>
+    </div>
+
+    <div class="embed-card">
+      <p class="eyebrow">Interactive data</p>
+      <h2>Explore a Tableau visualization</h2>
+      <p>This interactive Tableau dashboard explores historical storm data. Try selecting marks or using its controls.</p>
+      <div class="tableau-frame">
+        <tableau-viz src="https://public.tableau.com/views/RegionalSampleWorkbook/Storms" toolbar="bottom" hide-tabs aria-label="Interactive Tableau visualization of historical storms"></tableau-viz>
+      </div>
+    </div>
+  </main>
+  <a class="back-to-top" href="#top">Back to top ↑</a>
+  <footer class="footer-note"><a href="index.html">Back to Tanner’s professional page</a> · <a href="pickleball-mixer.html">Open the app</a></footer>
+</body>
+</html>

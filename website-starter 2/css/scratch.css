@@ -1,0 +1,72 @@
+/* A small custom stylesheet made for scratch.html. */
+:root {
+  --court: #e5f0e2;
+  --court-line: #c9dfc5;
+  --ink: #16293d;
+  --green: #245c4b;
+  --gold: #f0bd55;
+  --card: #fffef9;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--court);
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.65;
+}
+a { color: var(--green); font-weight: 700; }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+.site-header { padding: 1rem 1.25rem; background: var(--ink); color: white; }
+.site-header nav { max-width: 1060px; margin: auto; display: flex; gap: 1rem; flex-wrap: wrap; }
+.site-header a { color: white; }
+.page-wrap { width: min(1060px, calc(100% - 2rem)); margin: 2rem auto 4rem; padding-bottom: 4rem; }
+.hero-card, .content-card, .embed-card {
+  background: var(--card);
+  border: 1px solid #d6e1d2;
+  border-radius: 1.1rem;
+  box-shadow: 0 16px 36px #16293d12;
+  padding: clamp(1.2rem, 4vw, 2.5rem);
+  margin-bottom: 1.25rem;
+}
+.hero-card { display: grid; grid-template-columns: 1.2fr .8fr; align-items: center; gap: 2rem; background: linear-gradient(140deg, #fffef9, #f1f7ed); }
+.eyebrow { margin: 0 0 .5rem; color: var(--green); text-transform: uppercase; letter-spacing: .14em; font: 700 .78rem/1.4 Arial, sans-serif; }
+h1, h2, h3 { line-height: 1.15; }
+h1 { max-width: 650px; margin: 0; font-size: clamp(2.4rem, 6vw, 4.3rem); letter-spacing: -.04em; }
+h2 { font-size: clamp(1.7rem, 4vw, 2.4rem); margin: 0 0 1rem; }
+h3 { font-size: 1.25rem; margin: 0 0 .6rem; }
+.hero-card p { max-width: 610px; }
+.hero-card img { display: block; width: min(100%, 320px); margin: auto; }
+.jump-link { display: inline-block; padding: .7rem 1rem; border-radius: 999px; background: var(--green); color: white; text-decoration: none; font-family: Arial, sans-serif; }
+.jump-link:hover { background: #174638; }
+.columns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.content-card ul, .content-card ol { padding-left: 1.4rem; }
+.content-card li { margin: .4rem 0; }
+.video-frame { width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: .8rem; background: #dfe7df; }
+.tableau-frame { width: 100%; min-height: 650px; }
+tableau-viz { width: 100%; height: 650px; display: block; }
+.positioning-section { scroll-margin-top: 1rem; }
+.layout-note { margin: 1.25rem 0 0; padding: 1rem; border-left: 4px solid var(--green); background: #eff6ec; }
+.positioning-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1.5rem; }
+.positioning-example { min-width: 0; padding: 1.2rem; border: 1px solid var(--court-line); border-radius: .9rem; background: #fff; }
+.positioning-example h3 { margin-top: 0; }
+.position-stage { position: relative; width: 100%; height: 150px; overflow: hidden; border-radius: .7rem; background-image: linear-gradient(135deg, #d9ebd2, #f8f3dc); }
+.stage-card { position: absolute; top: 38px; left: 22%; z-index: 1; display: grid; place-items: center; width: 58%; height: 82px; border: 2px solid #fff; border-radius: .7rem; background: var(--green); color: #fff; font: 700 1.2rem Arial, sans-serif; box-shadow: 0 8px 18px #16293d22; }
+.stage-label { position: absolute; top: 18px; right: 8%; z-index: 2; padding: .4rem .65rem; border-radius: 999px; background: var(--gold); color: var(--ink); font: 700 .8rem Arial, sans-serif; }
+.float-copy { min-height: 120px; }
+.float-court { float: left; width: 90px; height: 90px; margin: .2rem .9rem .5rem 0; }
+.inline-demo { display: inline; padding: .15rem .4rem; border-radius: .3rem; background: var(--court); font-weight: 700; }
+.block-demo { display: block; padding: .6rem .8rem; border-radius: .4rem; background: var(--court); font-weight: 700; }
+.background-demo { min-height: 210px; background-image: linear-gradient(135deg, #fffef9e8, #edf6e8e8), url("../assets/pickleball-court.svg"); background-position: center, right 1rem bottom 1rem; background-repeat: no-repeat; background-size: cover, 105px; }
+.legacy-note { margin: 1.25rem 0 0; padding: 1rem; border-left: 4px solid var(--gold); background: #fff8e5; }
+.back-to-top { position: fixed; right: 1rem; bottom: 1rem; z-index: 5; padding: .7rem 1rem; border-radius: 999px; background: var(--ink); color: #fff; text-decoration: none; box-shadow: 0 5px 18px #16293d33; font: 700 .9rem Arial, sans-serif; }
+.back-to-top:hover { background: var(--green); color: #fff; }
+.footer-note { padding: 1rem 1rem 5rem; text-align: center; color: #526171; font-family: Arial, sans-serif; }
+@media (max-width: 720px) {
+  .hero-card, .columns { grid-template-columns: 1fr; }
+  .positioning-grid { grid-template-columns: 1fr; }
+  .hero-card img { width: min(70%, 260px); }
+  tableau-viz { height: 540px; }
+}
